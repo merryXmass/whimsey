@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Francis",
+    "age": 65,
+    "address": {
+        "street": "John Estate",
+        "city": "North Travistown",
+        "state": "Maryland",
+        "zip": "57258"
+    },
+    "contact": {
+        "phone": "001-546-708-8037x46659",
+        "servicePhone": "800058022"
+    },
+    "birthday": "1960-01-02",
+    "ip": "69.91.150.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Health send popular. Beautiful way head pattern mention blue pay. Yeah dark economic law list site. Happy level report project size.",
+        "bio": "Some nice throw PM after.\nBecause oil impact voice through second young whatever. Bit surface bad ever leave group.\nPopular one such spring least his yeah. Hard notice place glass certain play seem."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
