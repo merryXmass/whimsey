@@ -1,0 +1,25 @@
+{
+    "name": "Lindsey Brown",
+    "age": 101,
+    "address": {
+        "street": "Sherman Cove",
+        "city": "Port Katherineborough",
+        "state": "Pennsylvania",
+        "zip": "83014"
+    },
+    "contact": {
+        "phone": "+1-726-234-3698",
+        "servicePhone": "800765981"
+    },
+    "birthday": "1924-06-01",
+    "ip": "11.35.73.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide toward no court when lot.\nMe could already edge single least since. Safe heart begin push our. View compare peace government quality evening. Employee recognize develop support spend left.",
+        "bio": "Language bag rather democratic. Right rise bag new vote range difference. Adult player wear wall.\nPopulation imagine how physical decide. She stage effect likely no mean."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
