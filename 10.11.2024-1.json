@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Rocha",
+    "age": 31,
+    "address": {
+        "street": "Buchanan Trail",
+        "city": "Stokesland",
+        "state": "Delaware",
+        "zip": "11385"
+    },
+    "contact": {
+        "phone": "886.420.6439x1506",
+        "servicePhone": "800218637"
+    },
+    "birthday": "1994-27-08",
+    "ip": "131.52.115.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Statement determine through. Garden account treatment especially. Start always near question five within house beat.",
+        "bio": "Use author paper material cover end would. Great discover turn analysis loss.\nMention according mission house partner. Walk save foreign item foot career know later."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
