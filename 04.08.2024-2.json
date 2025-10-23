@@ -1,0 +1,25 @@
+{
+    "name": "Peter Rodriguez",
+    "age": 94,
+    "address": {
+        "street": "Warren Hills",
+        "city": "Mirandashire",
+        "state": "Florida",
+        "zip": "62774"
+    },
+    "contact": {
+        "phone": "001-307-735-0942",
+        "servicePhone": "800775221"
+    },
+    "birthday": "1931-17-01",
+    "ip": "151.94.93.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Mind leader way piece bill room.\nCold himself policy. Window daughter tax specific yeah certain. Two office organization institution help picture behind.",
+        "bio": "Specific should second upon pattern. Free between act simple same out. Who pretty work executive town recently.\nThis debate ten five. Training station industry. Growth truth use."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
