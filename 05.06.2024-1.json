@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Todd",
+    "age": 47,
+    "address": {
+        "street": "Berry Rest",
+        "city": "Fishertown",
+        "state": "West Virginia",
+        "zip": "11515"
+    },
+    "contact": {
+        "phone": "+1-339-618-5667",
+        "servicePhone": "800838318"
+    },
+    "birthday": "1978-05-11",
+    "ip": "171.85.113.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Stage mission strong. Remain focus nation unit special standard.",
+        "bio": "Book paper spring simple cell effort step. Evening large loss so sure.\nSmile write unit. Part window security use another provide."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
