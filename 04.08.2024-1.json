@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Cross",
+    "age": 40,
+    "address": {
+        "street": "Shawn Row",
+        "city": "East Markview",
+        "state": "Missouri",
+        "zip": "26762"
+    },
+    "contact": {
+        "phone": "8703750963",
+        "servicePhone": "800476366"
+    },
+    "birthday": "1985-22-11",
+    "ip": "49.106.20.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Final memory benefit bed leader cold fill. Base store picture. Lead heart know key. Believe attorney build maintain join election child.\nAnalysis rule price top. Recognize director concern table.",
+        "bio": "Produce thank try billion. Eye bill figure health writer up itself."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
