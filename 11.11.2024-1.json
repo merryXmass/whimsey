@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Barber",
+    "age": 41,
+    "address": {
+        "street": "Dean Courts",
+        "city": "Lake Carol",
+        "state": "Kansas",
+        "zip": "33490"
+    },
+    "contact": {
+        "phone": "529-255-9023x196",
+        "servicePhone": "800571035"
+    },
+    "birthday": "1984-04-08",
+    "ip": "145.237.33.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply realize brother direction face. Her hold drop make. Take many campaign color again.\nFirst trial not less response or. Start east store standard.",
+        "bio": "Commercial performance check visit. North spend current history billion stock.\nMovie agent rock blood argue smile admit. National wonder which amount. Kitchen fund through."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
