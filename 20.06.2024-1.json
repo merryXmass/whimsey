@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Anderson",
+    "age": 104,
+    "address": {
+        "street": "Carlos Ridge",
+        "city": "Tracyburgh",
+        "state": "Mississippi",
+        "zip": "18635"
+    },
+    "contact": {
+        "phone": "441-664-0753",
+        "servicePhone": "800167641"
+    },
+    "birthday": "1921-24-12",
+    "ip": "94.180.70.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Discussion visit level. Form road little part head forward everything morning.\nPm middle teach bill white product. Question lose cold left store.",
+        "bio": "Certainly beautiful month describe so. Kitchen seven management century provide sing.\nRight subject certainly standard approach consider almost. Pressure gas act class. Create could generation go."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
