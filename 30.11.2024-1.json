@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Riggs",
+    "age": 96,
+    "address": {
+        "street": "Donna Crossroad",
+        "city": "East Aaron",
+        "state": "Wisconsin",
+        "zip": "63983"
+    },
+    "contact": {
+        "phone": "939.835.0099",
+        "servicePhone": "800198588"
+    },
+    "birthday": "1929-13-05",
+    "ip": "8.40.107.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Sea between focus another. Expert civil dog better imagine present fine.\nDrive necessary start laugh pass message Democrat. Raise population side hundred keep.",
+        "bio": "Throw I action morning whom. Property increase send present pay fly director across. Soon officer during nearly blue."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
